@@ -1,0 +1,110 @@
+{
+  "entry": "docs/amendments_log.md Entry 12",
+  "target": 60,
+  "integrity_exclusions": [],
+  "cohort_pool_ranks": [
+    1,
+    64
+  ],
+  "cohort_overlap_drop_ranks": [
+    33,
+    35,
+    55,
+    63
+  ],
+  "fresh_pool_ranks": [
+    65,
+    127
+  ],
+  "fresh_overlap_drops": [
+    {
+      "event_id": "F9132_s0",
+      "rank_pool": 76,
+      "phase": "fresh",
+      "conflicts_with": "F8994_s0",
+      "overlap_ratio": 1.0
+    },
+    {
+      "event_id": "F10262_s0",
+      "rank_pool": 100,
+      "phase": "fresh",
+      "conflicts_with": "F9528_s0",
+      "overlap_ratio": 1.0
+    },
+    {
+      "event_id": "F11692_s0",
+      "rank_pool": 101,
+      "phase": "fresh",
+      "conflicts_with": "F11527_s0",
+      "overlap_ratio": 1.0
+    }
+  ],
+  "fresh_usable_range": [
+    17,
+    29
+  ],
+  "fresh_event_ids": [
+    "F10223_s0",
+    "F13066_s0",
+    "F7826_s0",
+    "F11247_s0",
+    "F10908_s0",
+    "F10196_s0",
+    "F10119_s0",
+    "F10954_s0",
+    "F12753_s0",
+    "F12987_s0",
+    "F10317_s0",
+    "F11897_s0",
+    "F12587_s0",
+    "F3835_s0",
+    "F11062_s0",
+    "F12259_s0",
+    "F13057_s0",
+    "F10329_s0",
+    "F6623_s0",
+    "F10101_s0",
+    "F12330_s0",
+    "F8490_s0",
+    "F11912_s1",
+    "F7954_s0",
+    "F11604_s0",
+    "F11529_s0",
+    "F9845_s0",
+    "F10761_s0",
+    "F9587_s0",
+    "F10411_s0",
+    "F10688_s0",
+    "F10527_s0",
+    "F6817_s0",
+    "F12248_s0",
+    "F8251_s0",
+    "F17028_s0",
+    "F12412_s0",
+    "F11194_s0",
+    "F10257_s0",
+    "F12657_s0",
+    "F7810_s0",
+    "F9844_s0",
+    "F12981_s1",
+    "F12984_s0",
+    "F6978_s0",
+    "F10089_s0",
+    "F10507_s1",
+    "F10094_s1",
+    "F12244_s0",
+    "F9165_s0",
+    "F9307_s0",
+    "F11598_s0",
+    "F10955_s0",
+    "F11493_s1",
+    "F10165_s0",
+    "F12557_s0",
+    "F12044_s0",
+    "F11254_s0",
+    "F11111_s0",
+    "F8253_s0"
+  ],
+  "sealed_reserve_segments": 86,
+  "sealed_reserve_usable_ge_12": 48
+}

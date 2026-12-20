@@ -1,0 +1,93 @@
+{
+  "n_events": 60,
+  "n_labelled_rows": 64800,
+  "features": [
+    "dense_188",
+    "dense_247",
+    "dense_326",
+    "dense_431",
+    "dense_568",
+    "dense_750",
+    "dense_990",
+    "dense_1306",
+    "dense_1723",
+    "dense_2274",
+    "dense_3000",
+    "dense_3959",
+    "dense_5223",
+    "dense_6892",
+    "dense_9094",
+    "dense_12000"
+  ],
+  "logit_settings": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 2000
+  },
+  "gbm_settings": {
+    "early_stopping": false,
+    "random_state": 0,
+    "other": "scikit-learn defaults"
+  },
+  "anchor_max_gap": 2.220446049250313e-16,
+  "macro_auroc": {
+    "logit": {
+      "all": 0.6988605967078189,
+      "random": 0.7124071180555553,
+      "block": 0.5427725694444444,
+      "jitter": 0.8475431134259259
+    },
+    "gbm": {
+      "all": 0.7218297968106994,
+      "random": 0.6906516203703705,
+      "block": 0.5650486111111112,
+      "jitter": 0.8857780671296298
+    }
+  },
+  "gbm_minus_logit": {
+    "all": {
+      "mean": 0.022969200102880654,
+      "min": -0.11214313271604948,
+      "max": 0.10218749999999988,
+      "n_events_gbm_higher": 45
+    },
+    "random": {
+      "mean": -0.0217554976851852,
+      "min": -0.17576388888888883,
+      "max": 0.12215277777777778,
+      "n_events_gbm_higher": 25
+    },
+    "block": {
+      "mean": 0.022276041666666684,
+      "min": -0.146579861111111,
+      "max": 0.18204861111111115,
+      "n_events_gbm_higher": 38
+    },
+    "jitter": {
+      "mean": 0.03823495370370373,
+      "min": -0.1288541666666666,
+      "max": 0.12015624999999996,
+      "n_events_gbm_higher": 51
+    }
+  },
+  "sensitivity_macro_auroc": {
+    "gbm_30_iterations": {
+      "all": 0.7268532343106996,
+      "random": 0.7035315393518518,
+      "block": 0.5683721064814815,
+      "jitter": 0.8843917824074075
+    },
+    "gbm_300_iterations": {
+      "all": 0.7095653613683127,
+      "random": 0.6653851273148149,
+      "block": 0.5579169560185184,
+      "jitter": 0.8768813657407406
+    }
+  },
+  "versions": {
+    "python": "3.11.15",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "sklearn": "1.9.0"
+  }
+}

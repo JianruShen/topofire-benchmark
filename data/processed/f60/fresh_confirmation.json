@@ -1,0 +1,104 @@
+{
+  "entry": "docs/amendments_log.md Entry 12",
+  "created_utc": "2026-12-17T17:52:55.368780+00:00",
+  "n_events": 60,
+  "N1": {
+    "scope": "all",
+    "n_positive": 57,
+    "n_zero": 0,
+    "n_negative": 3,
+    "needed_positive": 40,
+    "wilcoxon_p": 4.2240948823699894e-11,
+    "median_d": 0.03985918209876532,
+    "median_d_ci95": [
+      0.031233603395061815,
+      0.04984765624999999
+    ],
+    "pass": true
+  },
+  "N2": {
+    "scope": "jitter",
+    "n_positive": 57,
+    "n_zero": 0,
+    "n_negative": 3,
+    "needed_positive": 40,
+    "wilcoxon_p": 2.4392633264127016e-11,
+    "median_d": 0.07460069444444456,
+    "median_d_ci95": [
+      0.06232638888888897,
+      0.08421875000000001
+    ],
+    "median_exceeds_n1": true,
+    "pass": true
+  },
+  "N3": {
+    "gating": false,
+    "full9_macro_all": 0.6607560120884773,
+    "band_all": [
+      0.615,
+      0.715
+    ],
+    "in_band_all": true,
+    "full9_macro_jitter": 0.7732760416666669,
+    "band_jitter": [
+      0.725,
+      0.825
+    ],
+    "in_band_jitter": true,
+    "holds": true
+  },
+  "N4": {
+    "gating": false,
+    "ceiling": 0.6,
+    "full9_macro_block": 0.5307019675925926,
+    "dense_macro_block": 0.5500086805555555,
+    "holds": true
+  },
+  "confirmed": true,
+  "macro_auroc": {
+    "Full-9": {
+      "all": 0.6607560120884773,
+      "random": 0.6844534143518518,
+      "block": 0.5307019675925926,
+      "jitter": 0.7732760416666669
+    },
+    "Dense-H0-16": {
+      "all": 0.6995136638374485,
+      "random": 0.7110379050925926,
+      "block": 0.5500086805555555,
+      "jitter": 0.8436548032407406
+    }
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 12,
+    "statistic": "median over events",
+    "interval": "percentile 2.5 to 97.5"
+  },
+  "cohort_lofo_macro_auroc_reference": {
+    "Dense-H0-16": {
+      "all": 0.6988605967078189,
+      "block": 0.5427725694444444,
+      "jitter": 0.8475431134259259,
+      "random": 0.7124071180555553
+    },
+    "Full-9": {
+      "all": 0.6646044881687241,
+      "block": 0.5330810185185185,
+      "jitter": 0.7754392361111112,
+      "random": 0.6923061342592594
+    }
+  },
+  "inputs_sha256": {
+    "frozen_models.json": "24c7d91c2ae09abdedca65046b357deac1bdc2852482dc3ffe7d3ff4483034bc",
+    "fresh_features.parquet": "55ac9584cf8a8d4cfde20a87ffd1d95be63f82633d73e843a95131614cb41f8e",
+    "selected_events.csv": "b3f75f07494463fe2dc4149c3428bbbd17692c8aad3366122d53a732bc8b3e1b"
+  },
+  "versions": {
+    "python": "3.11.15",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.0"
+  }
+}

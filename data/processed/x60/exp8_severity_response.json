@@ -1,0 +1,155 @@
+{
+  "n_events": 60,
+  "n_references": 720,
+  "logit_settings": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 2000
+  },
+  "hook_max_gaps": {
+    "dense_auroc_vs_exp5_variant_metrics": 1.1102230246251565e-16,
+    "full9_auroc_vs_exp4_ablation": 1.1102230246251565e-16,
+    "full9_scores_vs_exp4_severity_scores": 9.425793479067579e-14,
+    "full9_unseen_vs_exp4_family_transfer": 1.1102230246251565e-16
+  },
+  "models": {
+    "Full-9": {
+      "macro_auroc": {
+        "all": 0.6646044881687241,
+        "random": 0.6923061342592594,
+        "block": 0.5330810185185185,
+        "jitter": 0.7754392361111112
+      },
+      "mean_score_clean": 0.6163864839008422,
+      "mean_score": {
+        "random": [
+          0.6318755420215535,
+          0.6564605351189101,
+          0.6854346617812505,
+          0.7201666162868475
+        ],
+        "block": [
+          0.6284772841733451,
+          0.6293931652345235,
+          0.6367770323706796,
+          0.645866843704578
+        ],
+        "jitter": [
+          0.62466534008079,
+          0.6597124115998242,
+          0.705477899191671,
+          0.7485916144283771
+        ]
+      },
+      "share_level2_between": {
+        "random": 0.7444444444444445,
+        "block": 0.33611111111111114,
+        "jitter": 0.8597222222222223
+      },
+      "share_monotone": {
+        "random": 0.6430555555555556,
+        "block": 0.18333333333333332,
+        "jitter": 0.8138888888888889
+      },
+      "n_events_level4_above_level1": {
+        "random": 60,
+        "block": 51,
+        "jitter": 60
+      },
+      "n_events_level2_between": {
+        "random": 60,
+        "block": 25,
+        "jitter": 60
+      },
+      "unseen_family": {
+        "random": {
+          "unseen": 0.6784971064814816,
+          "seen": 0.6923061342592594,
+          "n_events_unseen_above_half": 60
+        },
+        "block": {
+          "unseen": 0.5145144675925926,
+          "seen": 0.5330810185185185,
+          "n_events_unseen_above_half": 45
+        },
+        "jitter": {
+          "unseen": 0.7172424768518518,
+          "seen": 0.7754392361111112,
+          "n_events_unseen_above_half": 60
+        }
+      }
+    },
+    "Dense-H0-16": {
+      "macro_auroc": {
+        "all": 0.6988605967078189,
+        "random": 0.7124071180555553,
+        "block": 0.5427725694444444,
+        "jitter": 0.8475431134259259
+      },
+      "mean_score_clean": 0.5853119521535035,
+      "mean_score": {
+        "random": [
+          0.6084505985817465,
+          0.6423062408613734,
+          0.6813052145493935,
+          0.7288695646169929
+        ],
+        "block": [
+          0.599333438883146,
+          0.6038587526461805,
+          0.6132007138708618,
+          0.6226453213375169
+        ],
+        "jitter": [
+          0.6069253517951831,
+          0.7038595746098121,
+          0.7642896593691846,
+          0.8018349244619433
+        ]
+      },
+      "share_level2_between": {
+        "random": 0.7222222222222222,
+        "block": 0.3680555555555556,
+        "jitter": 0.8875
+      },
+      "share_monotone": {
+        "random": 0.6263888888888889,
+        "block": 0.1986111111111111,
+        "jitter": 0.7791666666666667
+      },
+      "n_events_level4_above_level1": {
+        "random": 60,
+        "block": 56,
+        "jitter": 60
+      },
+      "n_events_level2_between": {
+        "random": 60,
+        "block": 32,
+        "jitter": 60
+      },
+      "unseen_family": {
+        "random": {
+          "unseen": 0.669654224537037,
+          "seen": 0.7124071180555553,
+          "n_events_unseen_above_half": 60
+        },
+        "block": {
+          "unseen": 0.5172071759259259,
+          "seen": 0.5427725694444444,
+          "n_events_unseen_above_half": 43
+        },
+        "jitter": {
+          "unseen": 0.7584771412037037,
+          "seen": 0.8475431134259259,
+          "n_events_unseen_above_half": 60
+        }
+      }
+    }
+  },
+  "versions": {
+    "python": "3.11.15",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "sklearn": "1.9.0"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "record": "scripts/30_fresh_operating_point.py, docstring",
+  "script_commit": "b3fe30738b3e9ddd9414ccc110199e8d724ce9b4 2026-12-17T12:42:19-07:00",
+  "head_at_run": "b3fe30738b3e9ddd9414ccc110199e8d724ce9b4",
+  "created_utc": "2026-12-17T19:42:25.054633+00:00",
+  "n_events": 60,
+  "O1": {
+    "n_positive": 56,
+    "n_zero": 0,
+    "n_negative": 4,
+    "needed_positive": 40,
+    "wilcoxon_p": 1.5799350266287238e-10,
+    "median_d": 0.08958333333333333,
+    "median_d_ci95": [
+      0.07361111111111111,
+      0.10833333333333334
+    ],
+    "pass": true
+  },
+  "O2": {
+    "n_positive": 59,
+    "n_zero": 0,
+    "n_negative": 1,
+    "needed_positive": 40,
+    "wilcoxon_p": 1.705846648461607e-11,
+    "median_d": 0.21666666666666667,
+    "median_d_ci95": [
+      0.20416666666666666,
+      0.24166666666666667
+    ],
+    "median_exceeds_o1": true,
+    "pass": true
+  },
+  "O3": {
+    "severe_tpr_gain": 0.0484259259259259,
+    "clean_fpr_change": -0.016666666666666663,
+    "pass": true
+  },
+  "O4": {
+    "gating": false,
+    "band": [
+      0.025,
+      0.1
+    ],
+    "Full-9": true,
+    "Dense-H0-16": true,
+    "holds": true
+  },
+  "confirmed": true,
+  "frozen_thresholds": {
+    "Full-9": {
+      "clean_flagged": 46,
+      "clean_fpr": 0.06388888888888888,
+      "mild_fpr": 0.08939814814814814,
+      "severe_tpr": 0.24840277777777778,
+      "severe_tpr_random": 0.2704166666666667,
+      "severe_tpr_block": 0.1317361111111111,
+      "severe_tpr_jitter": 0.34305555555555556
+    },
+    "Dense-H0-16": {
+      "clean_flagged": 34,
+      "clean_fpr": 0.04722222222222222,
+      "mild_fpr": 0.08347222222222223,
+      "severe_tpr": 0.2968287037037037,
+      "severe_tpr_random": 0.27291666666666664,
+      "severe_tpr_block": 0.10909722222222222,
+      "severe_tpr_jitter": 0.5084722222222222
+    }
+  },
+  "matched_thresholds": {
+    "Full-9": {
+      "clean_flagged": 36,
+      "severe_tpr": 0.21046296296296296,
+      "severe_tpr_random": 0.23,
+      "severe_tpr_block": 0.11013888888888888,
+      "severe_tpr_jitter": 0.29125
+    },
+    "Dense-H0-16": {
+      "clean_flagged": 36,
+      "severe_tpr": 0.29944444444444446,
+      "severe_tpr_random": 0.2764583333333333,
+      "severe_tpr_block": 0.1104861111111111,
+      "severe_tpr_jitter": 0.5113888888888889
+    }
+  },
+  "frozen_event_counts": {
+    "n_positive": 50,
+    "n_zero": 0,
+    "n_negative": 10,
+    "needed_positive": 40,
+    "wilcoxon_p": 2.5941026075961012e-06,
+    "median_d": 0.05277777777777778
+  },
+  "clean_fpr_by_size": {
+    "small_means_median_reference_size_at_most": 60,
+    "small": {
+      "n_events": 32,
+      "Full-9": 0.09375,
+      "Dense-H0-16": 0.057291666666666664
+    },
+    "other": {
+      "n_events": 28,
+      "Full-9": 0.02976190476190476,
+      "Dense-H0-16": 0.03571428571428571
+    }
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 14,
+    "statistic": "median over events",
+    "interval": "percentile 2.5 to 97.5"
+  },
+  "matched_threshold_values": {
+    "Full-9": 0.7603405752464625,
+    "Dense-H0-16": 0.7507283779766722
+  },
+  "frozen_threshold_values": {
+    "Full-9": 0.735290999310386,
+    "Dense-H0-16": 0.7521715319741383
+  },
+  "cohort_lofo_operating_point_reference": {
+    "Full-9": {
+      "clean_fpr": 0.05694444444444444,
+      "mild_fpr": 0.08657407407407407,
+      "severe_tpr": 0.24053240740740742,
+      "severe_tpr_random": 0.2596527777777778,
+      "severe_tpr_block": 0.12354166666666666,
+      "severe_tpr_jitter": 0.3384027777777778
+    },
+    "Dense-H0-16": {
+      "clean_fpr": 0.05277777777777778,
+      "mild_fpr": 0.08606481481481482,
+      "severe_tpr": 0.3008796296296296,
+      "severe_tpr_random": 0.2734027777777778,
+      "severe_tpr_block": 0.11,
+      "severe_tpr_jitter": 0.5192361111111111
+    }
+  },
+  "inputs_sha256": {
+    "frozen_operational.json": "da75de92cd8980dd86db7337c70ad82e7e6da6ba645f5958d7f360bbee73d385",
+    "fresh_features.parquet": "55ac9584cf8a8d4cfde20a87ffd1d95be63f82633d73e843a95131614cb41f8e",
+    "selected_events.csv": "b3f75f07494463fe2dc4149c3428bbbd17692c8aad3366122d53a732bc8b3e1b"
+  },
+  "versions": {
+    "python": "3.11.15",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.0"
+  }
+}
